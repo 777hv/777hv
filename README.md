@@ -1,14 +1,14 @@
 <img src="assets/banner.svg" alt="Hochma Valbuena · Desarrollador Web Full Stack" width="100%"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=900&color=8FDFCB&center=true&vCenter=true&width=700&lines=APIs+REST+en+PHP+y+ASP.NET+Core;Frontend+en+React+%2B+Vite;Despliegue+continuo+en+Azure;Arreglo+bugs+sin+perder+datos" alt="APIs REST, React, Azure"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=900&color=FF5A64&center=true&vCenter=true&width=700&lines=APIs+REST+en+PHP+y+ASP.NET+Core;Frontend+en+React+%2B+Vite;Despliegue+continuo+en+Azure;Arreglo+bugs+sin+perder+datos" alt="APIs REST, React, Azure"/>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/hochma-valbuena-0026b31a9"><img src="https://img.shields.io/badge/LinkedIn-0F1A24?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="mailto:hochmavalbuena777@gmail.com"><img src="https://img.shields.io/badge/Email-0F1A24?style=for-the-badge" alt="Email"/></a>
-  <a href="https://encuestas-777-ebfwazbjengahbf6.brazilsouth-01.azurewebsites.net"><img src="https://img.shields.io/badge/Demo_en_vivo-0F1A24?style=for-the-badge" alt="Demo en vivo"/></a>
-  <img src="https://img.shields.io/badge/Azure_Fundamentals-8FDFCB?style=for-the-badge" alt="Microsoft Certified: Azure Fundamentals"/>
+  <a href="https://www.linkedin.com/in/hochma-valbuena-0026b31a9"><img src="https://img.shields.io/badge/LinkedIn-1A0A10?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="mailto:hochmavalbuena777@gmail.com"><img src="https://img.shields.io/badge/Email-1A0A10?style=for-the-badge" alt="Email"/></a>
+  <a href="https://encuestas-777-ebfwazbjengahbf6.brazilsouth-01.azurewebsites.net"><img src="https://img.shields.io/badge/Demo_en_vivo-1A0A10?style=for-the-badge" alt="Demo en vivo"/></a>
+  <img src="https://img.shields.io/badge/Azure_Fundamentals-E5484D?style=for-the-badge" alt="Microsoft Certified: Azure Fundamentals"/>
 </p>
 
 ```csharp
