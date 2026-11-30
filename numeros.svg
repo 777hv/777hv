@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="136 commits en 4 meses, 6 proyectos de clientes, 49 hojas de Excel automatizadas, 5 de 5 en evaluaciones">
+  <style>
+    .card { fill: #1A0A10; stroke: #4A1420; stroke-width: 1.5; }
+    .num  { font: 700 54px 'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif; fill: #FF5A64; }
+    .lbl  { font: 17px 'Cascadia Code','JetBrains Mono',Consolas,'SF Mono',Menlo,monospace; fill: #C9A9B0; }
+  </style>
+  <g text-anchor="middle">
+    <rect class="card" x="4" y="4" width="282" height="162" rx="14"/>
+    <text class="num" x="145" y="88">136</text>
+    <text class="lbl" x="145" y="128">commits en 4 meses</text>
+
+    <rect class="card" x="308" y="4" width="282" height="162" rx="14"/>
+    <text class="num" x="449" y="88">6</text>
+    <text class="lbl" x="449" y="128">proyectos de clientes</text>
+
+    <rect class="card" x="612" y="4" width="282" height="162" rx="14"/>
+    <text class="num" x="753" y="88">49</text>
+    <text class="lbl" x="753" y="128">hojas Excel con VBA</text>
+
+    <rect class="card" x="916" y="4" width="280" height="162" rx="14"/>
+    <text class="num" x="1056" y="88">5/5</text>
+    <text class="lbl" x="1056" y="128">en evaluaciones</text>
+  </g>
+</svg>

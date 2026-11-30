@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Hochma Valbuena · Desarrollador Web Full Stack, junto a Hevel, su mascota dragón">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12060A"/>
+      <stop offset="1" stop-color="#3A0A12"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FF5A64" opacity="0.12"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.86" cy="0.55" r="0.4">
+      <stop offset="0" stop-color="#FF3A48" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#FF3A48" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#dots)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow)"/>
+  <rect x="0" y="0" width="8" height="320" fill="#E5484D"/>
+
+  <g font-family="'Cascadia Code','JetBrains Mono',Consolas,'SF Mono',Menlo,monospace">
+    <text x="72" y="92" font-size="20" fill="#FF8A95">// desarrollador web full stack</text>
+    <text x="72" y="262" font-size="19" fill="#8A6A74"><tspan fill="#FF5A64">$</tspan> git commit -m <tspan fill="#FFD08A">"código que no pierde datos"</tspan></text>
+    <text x="1150" y="300" font-size="15" text-anchor="end" fill="#FF8A95" opacity=".45">// hevel</text>
+  </g>
+
+  <g font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif">
+    <text x="70" y="160" font-size="60" font-weight="700" fill="#F7F1F2" letter-spacing="-1">Hochma Valbuena</text>
+    <text x="72" y="206" font-size="24" fill="#C9A9B0">PHP  ·  .NET (C#)  ·  React  ·  Azure  ·  Bogotá, Colombia</text>
+  </g>
+
+  <!-- Hevel, la mascota -->
+  <svg x="850" y="-14" width="340" height="340" viewBox="0 0 460 460">
+  <defs>
+    <radialGradient id="fondo" cx="0.5" cy="0.45" r="0.7">
+      <stop offset="0" stop-color="#4A0A12"/>
+      <stop offset="0.6" stop-color="#1E060B"/>
+      <stop offset="1" stop-color="#0A0306"/>
+    </radialGradient>
+    <radialGradient id="piel" cx="0.4" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#FF5A64"/>
+      <stop offset="1" stop-color="#C81E2C"/>
+    </radialGradient>
+    <filter id="brillo" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="cuerno" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF2DD"/>
+      <stop offset="1" stop-color="#E8B888"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono   { font-family: 'Cascadia Code','JetBrains Mono',Consolas,monospace; font-weight: 700; }
+    .anim   { transform-box: fill-box; }
+    .salta  { animation: salta 2.4s ease-in-out infinite; transform-origin: center bottom; }
+    .sombra { animation: sombra 2.4s ease-in-out infinite; transform-origin: center; }
+    .ojo    { animation: parpadeo 4s infinite; transform-origin: center; }
+    .brazo  { animation: saluda 1.2s ease-in-out infinite; transform-origin: 0% 100%; }
+    .alaI   { animation: aleteoI .7s ease-in-out infinite alternate; transform-origin: 100% 80%; }
+    .alaD   { animation: aleteoD .7s ease-in-out infinite alternate; transform-origin: 0% 80%; }
+    .codigo { animation: sube 24s linear infinite; }
+    .cola   { animation: cola 2s ease-in-out infinite; transform-origin: 0% 100%; }
+    .circuito { stroke-dasharray: 6 5; animation: corriente 1.2s linear infinite; }
+    .brasa  { animation: brasa 5s linear infinite; opacity: 0; }
+    .b2 { animation-delay: 1.2s; } .b3 { animation-delay: 2.4s; } .b4 { animation-delay: 3.6s; }
+    @keyframes salta    { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-12px) } }
+    @keyframes sombra   { 0%,100% { transform: scaleX(1) } 50% { transform: scaleX(.8) } }
+    @keyframes parpadeo { 0%,44%,50%,100% { transform: scaleY(1) } 47% { transform: scaleY(.1) } }
+    @keyframes saluda   { 0%,100% { transform: rotate(-10deg) } 50% { transform: rotate(25deg) } }
+    @keyframes aleteoI  { from { transform: rotate(6deg) } to { transform: rotate(-10deg) } }
+    @keyframes aleteoD  { from { transform: rotate(-6deg) } to { transform: rotate(10deg) } }
+    @keyframes sube     { to { transform: translateY(-460px) } }
+    @keyframes cola     { 0%,100% { transform: rotate(-6deg) } 50% { transform: rotate(8deg) } }
+    @keyframes corriente { to { stroke-dashoffset: -22 } }
+    @keyframes brasa    { 0% { opacity: 0; transform: translateY(0) } 15% { opacity: .9 } 100% { opacity: 0; transform: translateY(-140px) } }
+    @media (prefers-reduced-motion: reduce) { .salta,.sombra,.ojo,.brazo,.alaI,.alaD,.codigo,.cola,.circuito,.brasa { animation: none; } .brasa { opacity: .7; } }
+  </style>
+  <ellipse class="anim sombra" cx="230" cy="412" rx="80" ry="10" fill="#000" opacity=".35"/>
+
+  <g class="anim salta">
+    <!-- cola con punta de flecha -->
+    <g class="anim cola">
+      <path d="M268 365 Q330 380 350 335 Q360 310 345 292" fill="none" stroke="#C81E2C" stroke-width="18" stroke-linecap="round"/>
+      <path d="M345 270 L362 300 L330 298 Z" fill="#8E1622"/>
+    </g>
+
+    <!-- alitas -->
+    <g class="anim alaI">
+      <path d="M198 312 L122 256 L62 228 Q84 262 86 294 Q102 284 116 300 Q128 292 142 312 Q166 306 198 334 Z" fill="#8E1622"/>
+      <g fill="none" stroke="#C81E2C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M198 312 L122 256 L62 228"/></g>
+      <g fill="none" stroke="#5A0A14" stroke-width="2.5" stroke-linecap="round"><path d="M122 256 L88 290"/><path d="M122 256 L116 298"/><path d="M122 256 L142 310"/></g>
+    </g>
+    <g class="anim alaD">
+      <path d="M262 312 L338 256 L398 228 Q376 262 374 294 Q358 284 344 300 Q332 292 318 312 Q294 306 262 334 Z" fill="#8E1622"/>
+      <g fill="none" stroke="#C81E2C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M262 312 L338 256 L398 228"/></g>
+      <g fill="none" stroke="#5A0A14" stroke-width="2.5" stroke-linecap="round"><path d="M338 256 L372 290"/><path d="M338 256 L344 298"/><path d="M338 256 L318 310"/></g>
+    </g>
+
+    <!-- patitas con garritas -->
+    <ellipse cx="203" cy="388" rx="24" ry="14" fill="#B01E2C"/>
+    <ellipse cx="257" cy="388" rx="24" ry="14" fill="#B01E2C"/>
+    <g fill="#FFE3C2"><circle cx="193" cy="397" r="3"/><circle cx="203" cy="399" r="3"/><circle cx="213" cy="397" r="3"/>
+      <circle cx="247" cy="397" r="3"/><circle cx="257" cy="399" r="3"/><circle cx="267" cy="397" r="3"/></g>
+
+    <!-- cuerpo con barriguita -->
+    <ellipse cx="230" cy="335" rx="58" ry="55" fill="url(#piel)"/>
+    <ellipse cx="230" cy="345" rx="36" ry="38" fill="#FFB199"/>
+    <g fill="none" stroke="#F08A78" stroke-width="2.5" stroke-linecap="round">
+      <path d="M204 330 Q230 336 256 330"/><path d="M200 348 Q230 354 260 348"/><path d="M206 366 Q230 372 254 366"/>
+    </g>
+
+    <!-- bracitos: el derecho saluda -->
+    <ellipse cx="178" cy="330" rx="12" ry="17" fill="#C81E2C"/>
+    <ellipse class="anim brazo" cx="284" cy="318" rx="12" ry="17" fill="#C81E2C"/>
+
+    <!-- cuernitos y crestas -->
+    <g fill="url(#cuerno)">
+      <path d="M168 126 C146 102 136 70 150 34 C158 68 178 90 208 106 Z"/>
+      <path d="M292 126 C314 102 324 70 310 34 C302 68 282 90 252 106 Z"/>
+    </g>
+    <g fill="none" stroke="#D9A672" stroke-width="2.5" stroke-linecap="round">
+      <path d="M152 96 Q166 94 176 104"/><path d="M146 74 Q156 72 164 82"/>
+      <path d="M308 96 Q294 94 284 104"/><path d="M314 74 Q304 72 296 82"/>
+    </g>
+    <path d="M214 100 L230 76 L246 100 Z" fill="#8E1622"/>
+    <path d="M120 188 Q86 176 76 148 Q104 156 126 166 Z" fill="#8E1622"/>
+    <path d="M340 188 Q374 176 384 148 Q356 156 334 166 Z" fill="#8E1622"/>
+
+    <!-- cabeza grande -->
+    <ellipse cx="230" cy="195" rx="118" ry="100" fill="url(#piel)"/>
+
+    <!-- HV con circuito en la frente -->
+    <g fill="none" stroke="#FFB070" stroke-width="2.5">
+      <path class="circuito" d="M168 142 L198 142"/><path class="circuito" d="M262 142 L292 142"/>
+    </g>
+    <g fill="#FFE0A0" filter="url(#brillo)"><circle cx="166" cy="142" r="3.5"/><circle cx="294" cy="142" r="3.5"/></g>
+    <text class="mono" x="230" y="150" text-anchor="middle" font-size="24" fill="#FFE0A0" filter="url(#brillo)">HV</text>
+
+    <!-- ojazos brillantes -->
+    <g class="anim ojo">
+      <ellipse cx="185" cy="192" rx="22" ry="26" fill="#1A0A10"/>
+      <ellipse cx="185" cy="206" rx="13" ry="7" fill="#FF7A1A" opacity=".85"/>
+      <circle cx="193" cy="181" r="8" fill="#fff"/><circle cx="178" cy="200" r="3.5" fill="#fff"/>
+    </g>
+    <g class="anim ojo">
+      <ellipse cx="275" cy="192" rx="22" ry="26" fill="#1A0A10"/>
+      <ellipse cx="275" cy="206" rx="13" ry="7" fill="#FF7A1A" opacity=".85"/>
+      <circle cx="283" cy="181" r="8" fill="#fff"/><circle cx="268" cy="200" r="3.5" fill="#fff"/>
+    </g>
+    <ellipse cx="145" cy="228" rx="18" ry="10" fill="#FFB0C0" opacity=".7"/>
+    <ellipse cx="315" cy="228" rx="18" ry="10" fill="#FFB0C0" opacity=".7"/>
+
+    <!-- hocico, naricita y sonrisa con colmillito -->
+    <ellipse cx="230" cy="242" rx="46" ry="28" fill="#E23A48"/>
+    <circle cx="218" cy="236" r="3.5" fill="#7A0E18"/><circle cx="242" cy="236" r="3.5" fill="#7A0E18"/>
+    <path d="M214 254 Q230 266 246 254" fill="none" stroke="#5A0A14" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M235 259 L242 258 L239 267 Z" fill="#fff"/>
+  </g>
+
+  </svg>
+</svg>
