@@ -1,62 +1,65 @@
-<h1 align="center">Hola, soy Hochma Valbuena 👋</h1>
+<img src="assets/banner.svg" alt="Hochma Valbuena · Desarrollador Web Full Stack" width="100%"/>
 
 <p align="center">
-  <b>Desarrollador Web Full Stack</b> · PHP · .NET (C#) · React · Azure<br/>
-  📍 Bogotá, Colombia · Estudiante de Ingeniería de Sistemas
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=900&color=8FDFCB&center=true&vCenter=true&width=700&lines=APIs+REST+en+PHP+y+ASP.NET+Core;Frontend+en+React+%2B+Vite;Despliegue+continuo+en+Azure;Arreglo+bugs+sin+perder+datos" alt="APIs REST, React, Azure"/>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/hochma-valbuena-0026b31a9"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:hochmavalbuena777@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://encuestas-777-ebfwazbjengahbf6.brazilsouth-01.azurewebsites.net"><img src="https://img.shields.io/badge/Demo_en_vivo-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Demo en vivo"/></a>
+  <a href="https://www.linkedin.com/in/hochma-valbuena-0026b31a9"><img src="https://img.shields.io/badge/LinkedIn-0F1A24?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="mailto:hochmavalbuena777@gmail.com"><img src="https://img.shields.io/badge/Email-0F1A24?style=for-the-badge" alt="Email"/></a>
+  <a href="https://encuestas-777-ebfwazbjengahbf6.brazilsouth-01.azurewebsites.net"><img src="https://img.shields.io/badge/Demo_en_vivo-0F1A24?style=for-the-badge" alt="Demo en vivo"/></a>
+  <img src="https://img.shields.io/badge/Azure_Fundamentals-8FDFCB?style=for-the-badge" alt="Microsoft Certified: Azure Fundamentals"/>
 </p>
 
----
+```csharp
+public record Desarrollador
+{
+    public string Nombre      => "Hochma Netsah Valbuena García";
+    public string Rol         => "Desarrollador Web Full Stack @ CleverCloud";
+    public string Estudio     => "Ingeniería de Sistemas · Areandina";
+    public string[] Stack     => ["PHP", "C# / .NET", "React", "MySQL", "SQL Server", "Azure"];
+    public string Regla       => "Ningún cambio sale a producción sin pasar por QA";
+    public string Aprendiendo => "Inglés y arquitectura en la nube";
+}
+```
 
-### 🚀 Sobre mí
+## ⚡ En números
 
-- 💼 **Desarrollador Web** en **CleverCloud** (remoto): plataforma SaaS multicliente con paneles de administración, APIs REST, portales para clientes y procesos automatizados.
-- 🏛️ **Practicante de Ingeniería de Sistemas** en la **Procuraduría General de la Nación**: automatización con macros VBA y optimización de bases de datos en Excel.
-- 🔧 Corrijo errores en producción **sin pérdida de datos**, hago migraciones de base de datos y trabajo por sprints con Git y pruebas en QA.
-- ☁️ **Microsoft Certified: Azure Fundamentals** (AZ-900).
-- 🤖 Uso IA en el desarrollo diario para analizar código, depurar y revisar cambios; valido cada resultado antes de liberarlo.
+<img src="assets/numeros.svg" alt="136 commits en 4 meses · 6 proyectos de clientes · 49 hojas de Excel automatizadas con VBA · 5/5 en evaluaciones" width="100%"/>
 
-### 🛠️ Tecnologías
+## 🛡️ Lo que más me enorgullece
 
-<p>
-  <img src="https://skillicons.dev/icons?i=php,mysql,js,html,css,react,vite&theme=dark" alt="Frontend y PHP"/><br/>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,azure,docker,githubactions,git,github&theme=dark" alt=".NET, Azure y DevOps"/>
+> En una plataforma SaaS de mantenimiento industrial encontré y corregí errores que **borraban datos de clientes en producción**: registros archivados en guardados parciales, valores sobrescritos con `NULL` y registros eliminados al resincronizar con la app móvil.
+
+Además construí:
+
+- ⏱️ **Cron jobs** que pausan, cierran y finalizan proyectos solos, con bitácora de auditoría y modo *dry run*.
+- 📱 Reportes diarios sincronizados con una **app móvil que funciona sin conexión**.
+- 📋 Un **sistema de encuestas** para hoteles: se envían solas al hacer check-out y muestran resultados con gráficas.
+- 📑 Aprobación de PDF que **obliga a leer el documento completo** (pdf.js).
+
+## 📊 Proyecto destacado: Encuestas de satisfacción
+
+<a href="https://encuestas-777-ebfwazbjengahbf6.brazilsouth-01.azurewebsites.net">
+  <img src="https://raw.githubusercontent.com/777hv/Encuesta-Satisfaccion/main/docs/capturas/resultados.png" alt="Resultados de una encuesta" width="100%"/>
+</a>
+
+<p align="center">
+  <a href="https://encuestas-777-ebfwazbjengahbf6.brazilsouth-01.azurewebsites.net"><b>🚀 Ver demo en vivo</b></a> ·
+  <a href="https://github.com/777hv/Encuesta-Satisfaccion"><b>📁 Ver código</b></a>
 </p>
 
-| Área | Herramientas |
-|---|---|
-| **Backend** | PHP, C# / ASP.NET Core Web API, Entity Framework Core, APIs REST, cron jobs |
-| **Bases de datos** | MySQL, SQL Server, Azure SQL |
-| **Frontend** | JavaScript, React (Vite), HTML5, CSS3, pdf.js |
-| **Nube y DevOps** | Azure App Service, Azure SQL, Azure Translator, Docker, GitHub Actions |
-| **Prácticas** | Git por ramas, Conventional Commits, Scrum, xUnit, pruebas en QA |
+API REST en **ASP.NET Core 10** con arquitectura por capas + **React/Vite** bilingüe con modo oscuro + **Azure Translator** para traducir respuestas. Probada con **xUnit** y desplegada sola con **GitHub Actions** a **Azure App Service** y **Azure SQL**.
 
-### 📂 Proyecto destacado
+## 🛠️ Herramientas
 
-#### [📊 Encuestas de satisfacción](https://github.com/777hv/Encuesta-Satisfaccion) · [Demo en vivo](https://encuestas-777-ebfwazbjengahbf6.brazilsouth-01.azurewebsites.net)
-
-Aplicación full stack para crear encuestas, compartirlas con un enlace público y analizar los resultados con gráficas.
-
-- **Backend:** API REST en ASP.NET Core 10 con arquitectura por capas y Entity Framework Core sobre SQL Server.
-- **Frontend:** React + Vite, interfaz bilingüe (español / inglés) y modo claro/oscuro.
-- **Azure:** traducción automática con Azure Translator, despliegue en App Service y Azure SQL.
-- **Calidad:** pruebas con xUnit, CI/CD con GitHub Actions y contenedor Docker.
-
-### 💡 Lo que he construido en el trabajo
-
-- ⏱️ Procesos automáticos (cron jobs) con bitácora de auditoría y modo de prueba (*dry run*).
-- 📱 Reportes diarios sincronizados con una app móvil que funciona sin conexión.
-- 📋 Módulo completo de encuestas: banco de preguntas aleatorio, envío automático por correo y resultados con gráficas.
-- ⚡ Optimización del tiempo de carga de resúmenes operativos.
-- 📑 Exportaciones a Excel con filtros y aprobación de PDF con lectura obligatoria (pdf.js).
-
-### 📊 Estadísticas
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=777hv&layout=compact&theme=github_dark&hide_border=true" alt="Lenguajes más usados" height="160"/>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,mysql,js,react,vite,cs,dotnet,azure,docker,githubactions,git&perline=11" alt="PHP, MySQL, JavaScript, React, Vite, C#, .NET, Azure, Docker, GitHub Actions, Git"/>
 </p>
+
+## 🐍 Mi actividad
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/777hv/777hv/output/snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/777hv/777hv/output/snake.svg" alt="Serpiente comiéndose mi gráfico de contribuciones"/>
+</picture>
