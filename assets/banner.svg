@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Hochma Valbuena · Desarrollador Web Full Stack">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#0E2A2A"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#8FDFCB" opacity="0.12"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.85" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#8FDFCB" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8FDFCB" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#dots)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#glow)"/>
+  <rect x="0" y="0" width="8" height="320" fill="#8FDFCB"/>
+
+  <g font-family="'Cascadia Code','JetBrains Mono',Consolas,'SF Mono',Menlo,monospace">
+    <text x="72" y="92" font-size="20" fill="#8FDFCB">// desarrollador web full stack</text>
+    <text x="72" y="262" font-size="19" fill="#64748B"><tspan fill="#8FDFCB">$</tspan> git commit -m <tspan fill="#E2B86B">"código que no pierde datos"</tspan></text>
+  </g>
+
+  <g font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif">
+    <text x="70" y="160" font-size="60" font-weight="700" fill="#F1F5F9" letter-spacing="-1">Hochma Valbuena</text>
+    <text x="72" y="206" font-size="24" fill="#94A3B8">PHP  ·  .NET (C#)  ·  React  ·  Azure  ·  Bogotá, Colombia</text>
+  </g>
+
+  <!-- el patrón del avatar de GitHub, como marca personal -->
+  <g transform="translate(905 70)" fill="#8FDFCB">
+    <rect x="45" y="0" width="45" height="45" rx="4"/>
+    <rect x="135" y="0" width="45" height="45" rx="4"/>
+    <rect x="0" y="45" width="45" height="45" rx="4"/>
+    <rect x="90" y="45" width="45" height="45" rx="4"/>
+    <rect x="180" y="45" width="45" height="45" rx="4"/>
+    <rect x="0" y="90" width="45" height="45" rx="4"/>
+    <rect x="45" y="90" width="45" height="45" rx="4"/>
+    <rect x="135" y="90" width="45" height="45" rx="4"/>
+    <rect x="180" y="90" width="45" height="45" rx="4"/>
+    <rect x="90" y="135" width="45" height="45" rx="4"/>
+  </g>
+</svg>
