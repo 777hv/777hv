@@ -51,6 +51,13 @@ Además construí:
 
 API REST en **ASP.NET Core 10** con arquitectura por capas + **React/Vite** bilingüe con modo oscuro + **Azure Translator** para traducir respuestas. Probada con **xUnit** y desplegada sola con **GitHub Actions** a **Azure App Service** y **Azure SQL**.
 
+## 🧪 Otros proyectos
+
+| Proyecto | Qué demuestra |
+| --- | --- |
+| [**enterprise-ai-feedback-intelligence**](https://github.com/777hv/enterprise-ai-feedback-intelligence) | API multi-organización en **Python/FastAPI + PostgreSQL**: importación CSV con JWT y roles, clasificación de comentarios, dashboard comparativo y consultas con citas. Front en **React + TypeScript**. CI con pruebas de integración. |
+| [**azure-infra-lab**](https://github.com/777hv/azure-infra-lab) | Operación en la nube: scripts **PowerShell** con pruebas Pester, **Terraform** (VNet, NSG, Key Vault), la app en **Kubernetes** y empaquetada con **Helm**. CI con `terraform validate` y `helm lint`. |
+
 ## 🛠️ Herramientas
 
 <p align="center">
@@ -65,9 +72,4 @@ API REST en **ASP.NET Core 10** con arquitectura por capas + **React/Vite** bili
 </picture>
 
 
-## 🧪 Otros proyectos
 
-| Proyecto | Qué demuestra |
-| --- | --- |
-| [**enterprise-ai-feedback-intelligence**](https://github.com/777hv/enterprise-ai-feedback-intelligence) | API multi-organización en **Python/FastAPI + PostgreSQL**: importación CSV con JWT y roles, clasificación de comentarios, dashboard comparativo y consultas con citas. Front en **React + TypeScript**. CI con pruebas de integración. |
-| [**azure-infra-lab**](https://github.com/777hv/azure-infra-lab) | Operación en la nube: scripts **PowerShell** con pruebas Pester, **Terraform** (VNet, NSG, Key Vault), la app en **Kubernetes** y empaquetada con **Helm**. CI con `terraform validate` y `helm lint`. |
