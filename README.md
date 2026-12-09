@@ -54,7 +54,7 @@ API REST en **ASP.NET Core 10** con arquitectura por capas + **React/Vite** bili
 ## 🛠️ Herramientas
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,mysql,js,react,vite,cs,dotnet,azure,docker,githubactions,git&perline=11" alt="PHP, MySQL, JavaScript, React, Vite, C#, .NET, Azure, Docker, GitHub Actions, Git"/>
+  <img src="https://skillicons.dev/icons?i=php,mysql,js,ts,react,vite,cs,dotnet,py,fastapi,postgres,azure,docker,kubernetes,terraform,githubactions,git&perline=9" alt="PHP, MySQL, JavaScript, TypeScript, React, Vite, C#, .NET, Python, FastAPI, PostgreSQL, Azure, Docker, Kubernetes, Terraform, GitHub Actions, Git"/>
 </p>
 
 ## 🐍 Mi actividad
@@ -63,3 +63,11 @@ API REST en **ASP.NET Core 10** con arquitectura por capas + **React/Vite** bili
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/777hv/777hv/output/snake-dark.svg"/>
   <img src="https://raw.githubusercontent.com/777hv/777hv/output/snake.svg" alt="Serpiente comiéndose mi gráfico de contribuciones"/>
 </picture>
+
+
+## 🧪 Otros proyectos
+
+| Proyecto | Qué demuestra |
+| --- | --- |
+| [**enterprise-ai-feedback-intelligence**](https://github.com/777hv/enterprise-ai-feedback-intelligence) | API multi-organización en **Python/FastAPI + PostgreSQL**: importación CSV con JWT y roles, clasificación de comentarios, dashboard comparativo y consultas con citas. Front en **React + TypeScript**. CI con pruebas de integración. |
+| [**azure-infra-lab**](https://github.com/777hv/azure-infra-lab) | Operación en la nube: scripts **PowerShell** con pruebas Pester, **Terraform** (VNet, NSG, Key Vault), la app en **Kubernetes** y empaquetada con **Helm**. CI con `terraform validate` y `helm lint`. |
